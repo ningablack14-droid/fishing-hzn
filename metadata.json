@@ -1,0 +1,6 @@
+{
+  "name": "ملك الصيد",
+  "description": "لعبة صيد أسماك متكاملة باللمس مع 14 عمقاً بحرياً، وأكثر من 36 نوع سمك، ومطبخ لتجهيز الأسماك، ومتجر للتطويرات وتطوير القارب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
